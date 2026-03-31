@@ -1,0 +1,5 @@
+{
+  "name": "Neon Space Shooter",
+  "description": "A 2D space shooter game with enemies, power-ups, and a score system.",
+  "requestFramePermissions": []
+}
